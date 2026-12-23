@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "vp dev",
+    "build": "tsc --noEmit && vp build",
     "typecheck": "tsc --noEmit",
-    "preview": "vite preview",
+    "preview": "vp preview",
     "gen:types": "cd .. && npx supabase gen types typescript --linked --schema public > web/src/lib/database.types.ts"
   },
   "dependencies": {
@@ -24,6 +24,13 @@
     "@vitejs/plugin-react": "^6.1.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
+    "vite-plus": "1.11.1"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
+    "@volar/typescript": {
+      "typescript": "$typescript"
+    }
   }
 }

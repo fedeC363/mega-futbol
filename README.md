@@ -12,7 +12,7 @@ Plataforma web de reservas de canchas de fútbol para un predio ubicado en San J
 
 **Frontend**
 - React + TypeScript
-- Vite
+- Vite+ (`vite-plus`: Vite con su toolchain unificado)
 - Tailwind CSS
 - Recharts (gráficos del panel de estadísticas)
 
@@ -59,7 +59,7 @@ Plataforma web de reservas de canchas de fútbol para un predio ubicado en San J
 ```
 mega-futbol/
 ├── specs/          # Documentos de especificación del proyecto, numerados (00 a 05)
-├── web/            # Frontend (React + TypeScript + Vite + Tailwind)
+├── web/            # Frontend (React + TypeScript + Vite+ + Tailwind)
 ├── supabase/       # Migraciones de base de datos y funciones (RPC / Edge Functions)
 ├── CLAUDE.md       # Guía de contexto del proyecto para Claude Code
 ├── .env.example    # Variables de entorno necesarias (sin valores reales)

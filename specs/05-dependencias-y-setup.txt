@@ -69,7 +69,13 @@ dependencies:
   - react-router-dom              -- ruteo entre pantallas
 
 devDependencies:
-  - vite                          -- bundler/dev server
+  - vite-plus                     -- Vite+ (comando `vp`): bundler/dev
+                                     server. Pide Node ^22.18, ^24.11
+                                     o >=26
+  - vite                          -- alias a @voidzero-dev/vite-plus-core.
+                                     Al actualizar vite-plus, cambiar
+                                     tambien esta version (y la de
+                                     `overrides`) por la que pida
   - @vitejs/plugin-react
 
 El framework de estilos (CSS plano, Tailwind, styled-components, etc.)
