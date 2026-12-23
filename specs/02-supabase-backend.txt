@@ -257,6 +257,10 @@ IMMUTABLE.
       noche), mas el total.
     - Cuenta solo 'confirmada' y 'completada': una cancelada no se
       alquilo y una 'pendiente_pago' todavia no esta cerrada.
+    - Ademas de un admin logueado, la acepta la service role (sin
+      sesion): la usa el servidor MCP de admin que corre local
+      (mega-futbol-mcp-admin). No abre nada: la service role ya lee
+      todo salteando la RLS.
 
 18) borrar_reservas_vencidas()
     returns int (cuantas borro)
