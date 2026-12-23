@@ -383,11 +383,11 @@ Una sola vez por maquina:
 Ciclo de cada cambio de esquema:
 - supabase migration new <nombre>   -- crea un archivo SQL vacio en
                                         supabase/migrations/
-- supabase db push --dry-run        -- muestra que migraciones se
+- supabase db push --remote --dry-run -- muestra que migraciones se
                                         aplicarian, sin tocar nada
-- supabase db push                  -- aplica las migraciones pendientes al
+- supabase db push --remote         -- aplica las migraciones pendientes al
                                         proyecto en la nube
-- supabase migration list           -- compara las migraciones del repo con
+- supabase migration list --remote  -- compara las migraciones del repo con
                                         las ya aplicadas en la nube
 
 IMPORTANTE: una migracion que ya se aplico con `db push` NO se edita.

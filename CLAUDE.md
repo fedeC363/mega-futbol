@@ -90,9 +90,9 @@ Detalle completo en `specs/02-supabase-backend.txt`.
 npx supabase login                                   # una vez por máquina
 npx supabase link --project-ref btnfakfcyqccgshpmzrp # una vez; pide la password de la DB
 npx supabase migration new <nombre>
-npx supabase db push --dry-run                       # ver qué se aplicaría
-npx supabase db push                                 # aplicar migraciones a la nube
-npx supabase migration list                          # repo vs. nube
+npx supabase db push --remote --dry-run              # ver qué se aplicaría
+npx supabase db push --remote                        # aplicar migraciones a la nube
+npx supabase migration list --remote                 # repo vs. nube
 ```
 
 Una migración ya aplicada con `db push` no se edita: se corrige con una

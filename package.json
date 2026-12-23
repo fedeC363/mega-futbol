@@ -9,8 +9,8 @@
     "typecheck": "npm --prefix web run typecheck",
     "preview": "npm --prefix web run preview",
     "setup": "npm --prefix web install",
-    "db:push": "npx -y supabase@latest db push",
-    "db:list": "npx -y supabase@latest migration list",
+    "db:push": "npx -y supabase@latest db push --remote",
+    "db:list": "npx -y supabase@latest migration list --remote",
     "db:types": "npm --prefix web run gen:types"
   }
 }

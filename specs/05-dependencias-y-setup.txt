@@ -44,7 +44,7 @@ HERRAMIENTA DE LINEA DE COMANDOS
     scoop install supabase               (Windows con Scoop)
     brew install supabase/tap/supabase   (macOS con Homebrew)
   Todos los comandos de los specs se escriben como `supabase ...`; con
-  npx se antepone `npx`: `npx supabase db push`.
+  npx se antepone `npx`: `npx supabase db push --remote`.
   Se usa para: crear y aplicar migraciones al proyecto en la nube,
   desplegar Edge Functions y cargar secretos (ver comandos en el
   spec 02).
